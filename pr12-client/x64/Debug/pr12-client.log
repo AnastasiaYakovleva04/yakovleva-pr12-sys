@@ -1,0 +1,3 @@
+﻿  pr12-client.cpp
+C:\Users\Админ\Documents\программки\C++\pr12-client\pr12-client.cpp(11,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr12-client.vcxproj -> C:\Users\Админ\Documents\программки\C++\yakovleva-pr12\x64\Debug\pr12-client.exe
